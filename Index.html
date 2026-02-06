@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <title>Fortune Teller</title>
+    <style>
+        body { text-align: center; background: #121212; color: white; font-family: 'Khmer OS Battambang', sans-serif; padding-top: 50px; }
+        .crystal-ball { font-size: 100px; cursor: pointer; transition: 0.3s; }
+        .crystal-ball:hover { transform: scale(1.1); filter: drop-shadow(0 0 20px purple); }
+        #message { font-size: 24px; margin-top: 20px; color: #00ff88; min-height: 40px; }
+    </style>
+</head>
+<body>
+    <h1>គ្រូទាយ Digital 🔮</h1>
+    <p>សូមចុចលើគ្រាប់បាល់ដើម្បីមើលជោគវាសនាថ្ងៃនេះ</p>
+    
+    <div class="crystal-ball" onclick="tellFortune()">🔮</div>
+    <div id="message"></div>
+
+    <script>
+        function tellFortune() {
+            const fortunes = [
+                "ថ្ងៃនេះអ្នកនឹងមានសំណាងរឿងលុយកាក់! 💰",
+                "មានមនុស្សម្នាក់កំពុងលួចស្រលាញ់អ្នក! ❤️",
+                "ប្រយ័ត្នដើរជំពប់ជើង បើមិនមើលផ្លូវ! 🚶‍♂️",
+                "ញ៉ាំអីឱ្យឆ្ងាញ់ទៅ ថ្ងៃនេះជាថ្ងៃសំណាងរបស់អ្នក! 🍕",
+                "អ្នកនឹងទទួលបានដំណឹងល្អក្នុងពេលឆាប់ៗ! 🎊",
+                "កុំគេងយប់ជ្រៅពេក ប្រយ័ត្នខ្មោចលង! 👻"
+            ];
+            const random = fortunes[Math.floor(Math.random() * fortunes.length)];
+            document.getElementById('message').innerText = random;
+        }
+    </script>
+</body>
+</html>
